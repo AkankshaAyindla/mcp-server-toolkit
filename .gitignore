@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated artefacts
+docs/*.png
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
